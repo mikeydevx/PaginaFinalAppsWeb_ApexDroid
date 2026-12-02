@@ -80,3 +80,7 @@
       text-align: center;
   }
 }
+
+.catalogo-contenido { min-width: 0; }
+#productos { scroll-margin-top: 110px; }
+#productos .card-title { overflow-wrap: anywhere; }

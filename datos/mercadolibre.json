@@ -1,0 +1,299 @@
+{
+  "fuente": "Catalogo de Mercado Libre (importacion manual, no consulta en vivo del navegador)",
+  "consulta": "laptop",
+  "actualizado": "2026-12-02T06:06:41.2686342Z",
+  "productos": [
+    {
+      "id": "MLM69275831",
+      "name": "Oxyglow Enfriador Para Laptop, Ventilador Laptop Base Enfriadora Para Laptop Disipador Soporte Para Laptop 13 15 17.3 Pulgadas",
+      "status": "active",
+      "pictures": [
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_898261-MLA111335691561_052026-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_839537-MLA111337679603_052026-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_766833-MLA111335811073_052026-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_778316-MLA110399503670_052026-F.jpg",
+          "secure_url": null
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Oxyglow"
+        },
+        {
+          "name": "Línea",
+          "value_name": "Chill Mat"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Laptop Internal Cooling"
+        },
+        {
+          "name": "Color",
+          "value_name": "Negro"
+        },
+        {
+          "name": "Tipo de soporte",
+          "value_name": "Ajustable"
+        },
+        {
+          "name": "Materiales",
+          "value_name": "Aluminio"
+        },
+        {
+          "name": "Cantidad de posiciones",
+          "value_name": "6"
+        },
+        {
+          "name": "Es vertical",
+          "value_name": "No"
+        },
+        {
+          "name": "Es antideslizante",
+          "value_name": "Sí"
+        },
+        {
+          "name": "Con mouse pad",
+          "value_name": "No"
+        },
+        {
+          "name": "Con ventiladores",
+          "value_name": "Sí"
+        },
+        {
+          "name": "Cantidad de ventiladores",
+          "value_name": "6"
+        }
+      ]
+    },
+    {
+      "id": "MLM54368781",
+      "name": "Laptop Gamer, Laptop I5 De Hasta 3.60ghz, Computadora",
+      "status": "active",
+      "pictures": [
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_870659-MLA99586575006_122025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_618186-MLA90987134984_082025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_981948-MLA90986871910_082025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_683136-MLA90986871920_082025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_634560-MLA90987027920_082025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_647427-MLA90987135050_082025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_646069-MLA90986871986_082025-F.jpg",
+          "secure_url": null
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "KeeUiU"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Y10 PRO"
+        },
+        {
+          "name": "Marca del procesador",
+          "value_name": "Qualcomm"
+        },
+        {
+          "name": "Línea del procesador",
+          "value_name": "Celeron"
+        },
+        {
+          "name": "Con pantalla táctil",
+          "value_name": "No"
+        },
+        {
+          "name": "Modelo del procesador",
+          "value_name": "A4"
+        },
+        {
+          "name": "Capacidad total del módulo de memoria RAM",
+          "value_name": "16 GB"
+        },
+        {
+          "name": "Capacidad de disco SSD",
+          "value_name": "512 GB"
+        },
+        {
+          "name": "Resolución de la pantalla",
+          "value_name": "1920 px x 1080 px"
+        },
+        {
+          "name": "Nombre del sistema operativo",
+          "value_name": "Windows"
+        },
+        {
+          "name": "Edición del sistema operativo",
+          "value_name": "Home"
+        },
+        {
+          "name": "Tipo de producto",
+          "value_name": "Notebook"
+        },
+        {
+          "name": "Con salida para audífonos",
+          "value_name": "Sí"
+        },
+        {
+          "name": "Con pad numérico",
+          "value_name": "Sí"
+        },
+        {
+          "name": "Con teclado retroiluminado",
+          "value_name": "Sí"
+        },
+        {
+          "name": "Es gamer",
+          "value_name": "No"
+        },
+        {
+          "name": "Capacidad de la batería",
+          "value_name": "5.8 Ah"
+        },
+        {
+          "name": "Tamaño de la pantalla",
+          "value_name": "0.787 \""
+        },
+        {
+          "name": "Optimizado para IA",
+          "value_name": "No"
+        },
+        {
+          "name": "Velocidad máxima del procesador",
+          "value_name": "3.6 GHz"
+        },
+        {
+          "name": "Cantidad de núcleos",
+          "value_name": "2"
+        },
+        {
+          "name": "Tipo de resolución de la pantalla ",
+          "value_name": "Full HD"
+        },
+        {
+          "name": "Con Wi-Fi",
+          "value_name": "Sí"
+        },
+        {
+          "name": "Tipo de disco",
+          "value_name": "SSD"
+        },
+        {
+          "name": "Capacidad total de disco",
+          "value_name": "512 GB"
+        }
+      ]
+    },
+    {
+      "id": "MLM37103621",
+      "name": "Laptop Lenovo",
+      "status": "active",
+      "pictures": [
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_820155-MLA100041547777_122025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_916222-MLA99556909432_122025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_805460-MLA100041527949_122025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_628493-MLA93603640542_102025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_740269-MLA99556859522_122025-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_961940-MLA94025241001_102025-F.jpg",
+          "secure_url": null
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Lenovo"
+        },
+        {
+          "name": "Tipo de producto",
+          "value_name": "Notebook"
+        }
+      ]
+    },
+    {
+      "id": "MLM37109608",
+      "name": "Laptop Hp",
+      "status": "active",
+      "pictures": [
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_803703-MLU77905278165_072024-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_866830-MLU77685937636_072024-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_661116-MLU77905565709_072024-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_956767-MLU77905377681_072024-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_999983-MLU77685641074_072024-F.jpg",
+          "secure_url": null
+        },
+        {
+          "url": "https://http2.mlstatic.com/D_NQ_NP_778775-MLU77905377697_072024-F.jpg",
+          "secure_url": null
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "HP"
+        },
+        {
+          "name": "Tipo de producto",
+          "value_name": "Notebook"
+        }
+      ]
+    }
+  ]
+}

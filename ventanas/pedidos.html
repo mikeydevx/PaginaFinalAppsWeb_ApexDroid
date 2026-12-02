@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mis pedidos | APEXDROID</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/gestion.css"><link rel="stylesheet" href="../css/pedidos.css"></head>
+<body class="ventana">
+<header class="d-flex flex-wrap gap-3 align-items-center justify-content-between mb-4">
+<h1 class="h3 mb-0">Mis pedidos</h1>
+</header>
+<main>
+    <p id="confirmacion-pedido" role="status" aria-live="polite"></p>
+    <div class="table-responsive">
+        <table class="table table-bordered align-middle tabla-pedidos" aria-label="Mis pedidos">
+            <thead class="table-light">
+                <tr><th scope="col">Imagen</th><th scope="col">Producto</th><th scope="col">Estado</th></tr>
+            </thead>
+            <tbody id="lista-pedidos"></tbody>
+        </table>
+    </div>
+</main>
+<script src="../js/datos.js"></script><script src="../js/pedidos.js"></script>
+</body></html>

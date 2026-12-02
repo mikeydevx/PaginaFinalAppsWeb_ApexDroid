@@ -1,0 +1,9 @@
+.ventana { max-width: 1100px; margin: 0 auto; min-height: 100vh; }
+.card { border-color: var(--color-borde-gris); }
+.card h3, .card p, td { overflow-wrap: anywhere; }
+.table { min-width: 640px; }
+.table td:first-child { min-width: 210px; }
+.table td:nth-child(2), .table td:nth-child(3) { white-space: nowrap; }
+.form-control:focus, .form-select:focus { border-color: var(--color-rojo); box-shadow: 0 0 0 .15rem #b3000020; }
+@media (max-width: 600px) { .ventana { padding: 14px; } header nav .btn { font-size: 13px; } }
+

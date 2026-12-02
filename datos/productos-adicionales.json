@@ -1,0 +1,64 @@
+[
+  {
+    "id": "MLM6123817",
+    "nombre": "Samsung Galaxy Spica",
+    "marca": "Samsung",
+    "categoria": "celulares",
+    "descripcion": "Consulta sus características y elige el equipo para ti.",
+    "precio": 1299,
+    "descuento": 0,
+    "stock": 10,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_733215-MLA25146816533_112016-F.jpg",
+    "imagenes": [
+      "https://http2.mlstatic.com/D_NQ_NP_303215-MLA25146809244_112016-F.jpg"
+    ],
+    "especificaciones": "Marca: Samsung\nLínea: Galaxy\nModelo: Spica\nVersiones: GT-I5700"
+  },
+  {
+    "id": "MLM6007066",
+    "nombre": "Samsung Galaxy Chat",
+    "marca": "Samsung",
+    "categoria": "celulares",
+    "descripcion": "Consulta sus características y elige el equipo para ti.",
+    "precio": 1499,
+    "descuento": 0,
+    "stock": 10,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_520215-MLA25146360958_112016-F.jpg",
+    "imagenes": [
+      "https://http2.mlstatic.com/D_NQ_NP_747115-MLA25146363792_112016-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_617115-MLA25146360962_112016-F.jpg"
+    ],
+    "especificaciones": "Marca: Samsung\nLínea: Galaxy\nModelo: Chat\nEs celular de juego: No\nEs celular robusto: No\nNúmero de homologación de Anatel: 16541200953\nVersiones: GT-B5330L"
+  },
+  {
+    "id": "MLM48308625",
+    "nombre": "Sprint4deals Audífonos Con Cable, Audífonos Audífonos",
+    "marca": "SPRINT4DEALS",
+    "categoria": "audifonos",
+    "descripcion": "Consulta sus características y elige el equipo para ti.",
+    "precio": 349,
+    "descuento": 0,
+    "stock": 10,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_939064-MLA83457923230_042025-F.jpg",
+    "imagenes": [
+      "https://http2.mlstatic.com/D_NQ_NP_681196-MLA83458100626_042025-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_828361-MLA83457834288_042025-F.jpg"
+    ],
+    "especificaciones": "Marca: SPRINT4DEALS\nModelo: B07FLNWL3Y\nColor: Azul\nFormato del audífono: In-ear\nEs inalámbrico: No\nCon Bluetooth: No\nCon micrófono: Sí\nEs monoaural: No\nColor principal: Azul"
+  },
+  {
+    "id": "MLM62751532",
+    "nombre": "Audifonos Bluetooth, Audifonos Bluetoooth 5.0 Audifonos I",
+    "marca": "Rademax",
+    "categoria": "audifonos",
+    "descripcion": "Consulta sus características y elige el equipo para ti.",
+    "precio": 599,
+    "descuento": 0,
+    "stock": 10,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_956892-MLA100133150125_122025-F.jpg",
+    "imagenes": [
+      "https://http2.mlstatic.com/D_NQ_NP_765980-MLA99648328982_122025-F.jpg"
+    ],
+    "especificaciones": "Marca: Rademax\nLínea: TWS\nModelo: Rademax\nColor: B\nFormato del audífono: In-ear\nEs inalámbrico: Sí\nCon Bluetooth: Sí\nCon micrófono: Sí\nEs monoaural: No\nEs gamer: No\nEs infantil: No\nCon luz LED: No"
+  }
+]

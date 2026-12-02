@@ -1,51 +1,34 @@
-// cuenta
-//busca en sessionStorage los datos de quien inicio sesion
-const datosSesion = sessionStorage.getItem("sesionActiva");
-
-//si no hay sesion guardada, muestra un aviso y vuelve al login
-if (!datosSesion) {
-    alert("Inicia sesión para ver tu cuenta.");
-    window.top.location.href = "../inicio-sesion.html";
-} else {
-    //convierte los datos guardados en texto para que se pueda leer
-    const usuario = JSON.parse(datosSesion);
-
-    //busca los espacios donde se mostraran el nombre y el correo
-    const nombreUsuario = document.getElementById("nombre-usuario");
-    const correoUsuario = document.getElementById("correo-usuario");
-    const campoNombre = document.getElementById("campo-nombre");
-    const campoCorreo = document.getElementById("campo-correo");
-    const campoTelefono = document.getElementById("campo-telefono");
-    const botonGuardar = document.getElementById("btn-guardar");
-
-    // Busca la cuenta actual en la lista guardada durante el registro.
-    const cuentas = JSON.parse(localStorage.getItem("cuentas")) || [];
-    const cuentaActual = cuentas.find(
-        cuenta => cuenta.email.toLowerCase() === usuario.email.toLowerCase()
-    );
-
-    //muestra el nombre y el correo guardado al iniciar sesion
-    nombreUsuario.textContent = usuario.usuario;
-    correoUsuario.textContent = usuario.email;
-    campoNombre.value = usuario.usuario;
-    campoCorreo.value = usuario.email;
-    campoTelefono.value = cuentaActual?.telefono || "";
-
-    // Guarda el teléfono en la cuenta para que siga disponible después.
-    botonGuardar.addEventListener("click", () => {
-        if (!cuentaActual) {
-            alert("No se encontró la cuenta.");
-            return;
+const clienteCuenta = verificarAcceso();
+document.querySelectorAll(".card-opcion").forEach(opcion => {
+    opcion.addEventListener("keydown", function (evento) {
+        if (evento.key === "Enter" || evento.key === " ") {
+            evento.preventDefault();
+            opcion.click();
         }
-
-        cuentaActual.telefono = campoTelefono.value.trim();
-        localStorage.setItem("cuentas", JSON.stringify(cuentas));
-        alert("Teléfono guardado.");
     });
-}
-
-// Cierra la sesión actual y regresa al inicio
-function cerrarSesion() {
-    sessionStorage.removeItem("sesionActiva");
-    window.top.location.href = "../index.html";
+});
+if (clienteCuenta) {
+    document.getElementById("nombre-usuario").textContent = clienteCuenta.usuario;
+    document.getElementById("correo-usuario").textContent = clienteCuenta.email;
+    document.getElementById("campo-nombre").value = clienteCuenta.usuario;
+    document.getElementById("campo-correo").value = clienteCuenta.email;
+    document.getElementById("campo-telefono").value = clienteCuenta.telefono || "";
+    if (clienteCuenta.rol === "administrador") document.getElementById("opcion-administracion").hidden = false;
+    document.getElementById("form-cuenta").addEventListener("submit", function (evento) {
+        evento.preventDefault();
+        const actual = verificarAcceso();
+        if (!actual) return;
+        const nombre = document.getElementById("campo-nombre").value.trim();
+        const telefono = document.getElementById("campo-telefono").value.trim();
+        if (!nombre || (telefono && !/^\d{10}$/.test(telefono))) return alert("Revisa el nombre y el teléfono de 10 dígitos.");
+        const cuentas = cuentasGuardadas();
+        const cuenta = cuentas.find(c => c.email.toLowerCase() === actual.email.toLowerCase());
+        cuenta.usuario = nombre;
+        cuenta.telefono = telefono;
+        if (guardarDatos("cuentas", cuentas)) {
+            sessionStorage.setItem("sesionActiva", JSON.stringify({usuario:nombre, email:cuenta.email, rol:cuenta.rol}));
+            document.getElementById("nombre-usuario").textContent = nombre;
+            alert("Cambios guardados.");
+        }
+    });
 }

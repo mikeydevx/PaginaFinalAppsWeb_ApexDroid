@@ -15,7 +15,7 @@
     <div class="columna-izquierda">
       <div class="avatar">
         <div class="persona"><i class="bi bi-person"></i></div>
-        <div class="camara"><i class="bi bi-camera"></i></div>
+        <div class="camara" aria-hidden="true"><i class="bi bi-camera"></i></div>
       </div>
 
       <div class="usuario-nombre" id="nombre-usuario">Usuario</div>
@@ -23,23 +23,23 @@
 
       <div class="seccion-titulo">Información personal</div>
 
-      <form style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+      <form id="form-cuenta" style="width: 100%; display: flex; flex-direction: column; align-items: center;">
         <div class="formulario-grupo">
-          <label>Nombre</label>
-          <input type="text" id="campo-nombre" value="Usuario">
+          <label for="campo-nombre">Nombre</label>
+          <input type="text" id="campo-nombre" required maxlength="80" value="Usuario">
         </div>
 
         <div class="formulario-grupo">
-          <label>Correo Electrónico</label>
-          <input type="email" id="campo-correo" value="correo123@gmail.com">
+          <label for="campo-correo">Correo Electrónico</label>
+          <input type="email" id="campo-correo" readonly value="correo123@gmail.com">
         </div>
 
         <div class="formulario-grupo">
-          <label>Teléfono</label>
-          <input type="text" id="campo-telefono" placeholder="Tu teléfono">
+          <label for="campo-telefono">Teléfono</label>
+          <input type="text" id="campo-telefono" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="Tu teléfono">
         </div>
 
-        <button type="button" id="btn-guardar" class="btn-guardar">Guardar cambios</button>
+        <button type="submit" id="btn-guardar" class="btn-guardar">Guardar cambios</button>
       </form>
     </div>
 
@@ -48,7 +48,7 @@
 
     <div class="columna-derecha">
 
-      <div class="card-opcion">
+      <div class="card-opcion" role="button" tabindex="0" onclick="window.location.href='pedidos.html'">
         <div class="opcion-izquierda">
           <span class="icono"><i class="bi bi-basket2-fill"></i></span>
           <div class="option-info">
@@ -59,7 +59,7 @@
         <span class="flecha"><i class="bi bi-chevron-right"></i></span>
       </div>
 
-      <div class="card-opcion" onclick="window.location.href='direccion.html'">
+      <div class="card-opcion" role="button" tabindex="0" onclick="window.location.href='direccion.html'">
         <div class="opcion-izquierda">
           <span class="icono"><i class="bi bi-mailbox-flag"></i></span>
           <div class="option-info">
@@ -70,18 +70,7 @@
         <span class="flecha"><i class="bi bi-chevron-right"></i></span>
       </div>
 
-      <div class="card-opcion" onclick="window.location.href='metodo-pago.html'">
-        <div class="opcion-izquierda">
-          <span class="icono"><i class="bi bi-credit-card"></i></span>
-          <div class="option-info">
-            <h4>Métodos de pago</h4>
-            <p>Gestiona tus tarjetas y medios de pago</p>
-          </div>
-        </div>
-        <span class="flecha"><i class="bi bi-chevron-right"></i></span>
-      </div>
-
-      <div class="card-opcion">
+      <div class="card-opcion" role="button" tabindex="0" onclick="window.location.href='configuracion.html'">
         <div class="opcion-izquierda">
           <span class="icono"><i class="bi bi-nut"></i></span>
           <div class="option-info">
@@ -92,7 +81,8 @@
         <span class="flecha"><i class="bi bi-chevron-right"></i></span>
       </div>
 
-      <div class="card-opcion" onclick="cerrarSesion()">
+      <div id="opcion-administracion" hidden><a href="admin.html">Administrar productos y pedidos</a></div>
+      <div class="card-opcion" role="button" tabindex="0" onclick="cerrarSesion()">
         <div class="opcion-izquierda">
           <span class="icono"><i class="bi bi-box-arrow-left"></i></span>
           <div class="option-info">
@@ -110,6 +100,7 @@
     <p>Desarrollado por: Joanna Berenice Duran Zuñiga</p>
   </footer>
 
+  <script src="../js/datos.js"></script>
   <script src="../js/cuenta.js"></script>
 </body>
 
