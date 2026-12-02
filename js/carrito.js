@@ -23,9 +23,9 @@ function mostrarCarrito() {
             subtotal += precioFinal(producto) * item.cantidad;
             tarjeta.querySelector("strong").textContent = dinero(precioFinal(producto) * item.cantidad);
         }
-        if (!producto || item.cantidad > producto.stock) {
+        if (!producto || item.cantidad > producto.stock || precioFinal(producto) <= 0) {
             valido = false;
-            tarjeta.querySelector(".estado-item").textContent = producto ? "No hay suficientes unidades. Ajusta la cantidad o elimina el producto." : "Producto no disponible. Retíralo para continuar.";
+            tarjeta.querySelector(".estado-item").textContent = producto ? "Revisa el precio y las existencias o retira el producto para continuar." : "Producto no disponible. Retíralo para continuar.";
         }
         lista.appendChild(tarjeta);
     });

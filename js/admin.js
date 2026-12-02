@@ -49,6 +49,7 @@ document.getElementById("form-producto").addEventListener("submit", function (ev
     producto.stock = Number(producto.stock);
     if (!producto.nombre || !producto.marca || !producto.descripcion || !producto.especificaciones || !["computadoras", "celulares", "audifonos", "otros"].includes(producto.categoria)) return alert("Completa los datos del producto.");
     if (!Number.isFinite(producto.precio) || producto.precio <= 0 || !Number.isFinite(producto.descuento) || producto.descuento < 0 || producto.descuento >= 100 || !Number.isInteger(producto.stock) || producto.stock < 0) return alert("Revisa precio, descuento y existencias.");
+    if (precioFinal(producto) <= 0) return alert("El precio con descuento debe ser de al menos $0.01.");
     if (producto.imagen && !producto.imagen.startsWith("https://") && !producto.imagen.startsWith("assets/")) return alert("Usa una imagen HTTPS o una ruta que comience con assets/.");
     const productos = productosGuardados();
     if (productoEditado) {

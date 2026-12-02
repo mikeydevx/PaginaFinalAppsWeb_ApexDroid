@@ -163,8 +163,8 @@ function favoritosGuardados() {
 function agregarProducto(id) {
     if (!verificarAcceso("cliente")) return false;
     const producto = productoPorId(id);
-    if (!producto || producto.stock < 1) {
-        alert("Este producto no tiene existencias.");
+    if (!producto || producto.stock < 1 || precioFinal(producto) <= 0) {
+        alert("Este producto no está disponible para comprar.");
         return false;
     }
     const carrito = carritoGuardado();

@@ -220,3 +220,7 @@ body {
 }
 .card-opcion:focus-visible { outline: 2px solid #b00000; outline-offset: 3px; }
 .camara { cursor: default; }
+.formulario-grupo input:focus-visible, .btn-guardar:focus-visible {
+    outline: 2px solid #b00000;
+    outline-offset: 3px;
+}

@@ -23,6 +23,10 @@ function revisarCompra() {
             return;
         }
         const precio = precioFinal(producto);
+        if (!Number.isFinite(precio) || precio <= 0) {
+            valido = false;
+            return;
+        }
         subtotal += precio * item.cantidad;
         renglones.push({id: producto.id, nombre: producto.nombre, imagen: producto.imagen, precio: precio, cantidad: item.cantidad});
     });
@@ -39,7 +43,8 @@ if (compraInicial) {
     totalMostrado = compraInicial.total;
     document.getElementById("subtotal-pago").textContent = dinero(compraInicial.subtotal);
     document.getElementById("total-pago").textContent = dinero(totalMostrado);
-    const preferido = compraInicial.cuenta.metodoPago || "transferencia";
+    const preferido = ["tarjeta", "transferencia"].includes(compraInicial.cuenta.metodoPago)
+        ? compraInicial.cuenta.metodoPago : "transferencia";
     document.getElementById("pago-" + preferido).checked = true;
 }
 document.getElementById("form-metodo-pago").addEventListener("submit", function (evento) {
